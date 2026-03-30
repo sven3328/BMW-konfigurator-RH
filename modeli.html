@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BMW | Modeli</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-bg">
+  <header class="topbar">
+    <a class="brand" href="index.html">BMW Konfigurator</a>
+    <nav class="nav">
+      <a href="index.html">Početna</a>
+      <a href="modeli.html" class="active">Modeli</a>
+      <a href="ponude.html">Ponude u poslovnici</a>
+      <a href="lokacija.html">Lokacija</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section card">
+      <div class="flex-between gap">
+        <div>
+          <h1>Modeli</h1>
+          <p class="muted">Filtriraj po gorivu i karoseriji, pa klikni “Konfiguriraj”.</p>
+        </div>
+
+        <a class="btn btn-ghost" href="konfigurator.html">Otvori konfigurator</a>
+      </div>
+
+      <div class="filters">
+        <div class="field">
+          <label for="fuelSelect">Gorivo</label>
+          <select id="fuelSelect">
+            <option value="all">Sve</option>
+            <option value="Benzin">Benzin</option>
+            <option value="Dizel">Dizel</option>
+            <option value="Električni">Električni</option>
+            <option value="Hybrid">Hybrid</option>
+            <option value="Plug-in Hybrid">Plug-in Hybrid</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="bodySelect">Karoserija</label>
+          <select id="bodySelect">
+            <option value="all">Sve</option>
+            <option value="Hatchback">Hatchback</option>
+            <option value="Gran Coupe">Gran Coupe</option>
+            <option value="Sedan">Limuzina (Sedan)</option>
+            <option value="Touring">Karavan (Touring)</option>
+            <option value="Coupe">Coupe</option>
+            <option value="SUV">SUV</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="seriesSelect">Serija</label>
+          <select id="seriesSelect">
+            <option value="all">Sve</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>&nbsp;</label>
+          <button class="btn btn-primary" id="resetFilters">Reset</button>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div id="modelsWrap" class="models-grid"></div>
+
+      <div class="divider"></div>
+      <p class="muted">
+        Ako želiš “prave” fotke: u <code>js/data.js</code> svakom modelu možeš postaviti <code>image</code> na putanju slike (npr. <code>assets/g20.jpg</code>).
+      </p>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

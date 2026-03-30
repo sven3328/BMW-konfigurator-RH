@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BMW | Konfigurator</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">BMW Konfigurator</a>
+    <nav class="nav">
+      <a href="index.html" class="active">Početna</a>
+      <a href="modeli.html">Modeli</a>
+      <a href="ponude.html">Ponude u poslovnici</a>
+      <a href="lokacija.html">Lokacija</a>
+    </nav>
+  </header>
+
+  <!-- HERO: 3 slike preko cijele širine -->
+  <section class="hero">
+    <div class="hero-slices" aria-hidden="true">
+      <div class="slice slice-1"></div>
+      <div class="slice slice-2"></div>
+      <div class="slice slice-3"></div>
+    </div>
+
+    <div class="hero-overlay">
+      <h1 class="hero-title">BMW</h1>
+      <p class="hero-quote">“Bmw gradi emociju, a ne automobile.”</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="modeli.html">Konfiguriraj odmah</a>
+        <a class="btn btn-ghost" href="lokacija.html">Posjeti poslovnicu</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="card section">
+      <h2>Izaberite svoj BMW</h2>
+      <p class="muted">Klikom se otvara mali prozor s informacijama.</p>
+
+      <div class="grid-3">
+        <button class="tile" data-modal="servis">
+          <span class="tile-title">Zatražite servis</span>
+          <span class="tile-sub">Brzi termin i pregled</span>
+        </button>
+
+        <button class="tile" data-modal="ponuda">
+          <span class="tile-title">Zatražite ponudu</span>
+          <span class="tile-sub">Razgovor o konfiguraciji</span>
+        </button>
+
+        <button class="tile" data-modal="probna">
+          <span class="tile-title">Probna vožnja</span>
+          <span class="tile-sub">Iskustvo prije odluke</span>
+        </button>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="contact">
+        <h3>Kontakt</h3>
+        <p><strong>Mobitel:</strong> <a href="tel:+385914151515">091 415 1515</a></p>
+        <p><strong>Email:</strong> <a href="mailto:svenr2007@gmail.com">svenr2007@gmail.com</a></p>
+      </div>
+    </section>
+
+    <section class="footer-note">
+      <p class="muted">
+        Napomena: Ovo je školski projekt (demo). Cijene konfiguracije se računaju iz zadanih vrijednosti + doplate.
+      </p>
+    </section>
+  </main>
+
+  <!-- MODAL -->
+  <div class="modal-backdrop" id="modalBackdrop" hidden></div>
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-head">
+      <h3 id="modalTitle">Naslov</h3>
+      <button class="icon-btn" id="modalClose" aria-label="Zatvori">✕</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

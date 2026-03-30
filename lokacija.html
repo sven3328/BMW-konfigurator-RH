@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BMW | Lokacija</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-bg">
+  <header class="topbar">
+    <a class="brand" href="index.html">BMW Konfigurator</a>
+    <nav class="nav">
+      <a href="index.html">Početna</a>
+      <a href="modeli.html">Modeli</a>
+      <a href="ponude.html">Ponude u poslovnici</a>
+      <a href="lokacija.html" class="active">Lokacija</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section card">
+      <h1>Lokacija</h1>
+      <p class="muted">
+        Industrijska zona Jankomir, Zagreb — <strong>prva BMW poslovnica na zapadu</strong>.
+      </p>
+
+      <div class="location-grid">
+        <div class="location-info">
+          <h3>Adresa</h3>
+          <p><strong>BMW Poslovnica Zapad</strong><br/>
+            Jankomir Industrijska Zona 12<br/>
+            10000 Zagreb, Hrvatska
+          </p>
+
+          <div class="divider"></div>
+
+          <h3>Kontakt</h3>
+          <p><strong>Mobitel:</strong> <a href="tel:+385914151515">091 415 1515</a></p>
+          <p><strong>Email:</strong> <a href="mailto:svenr2007@gmail.com">svenr2007@gmail.com</a></p>
+
+          <div class="divider"></div>
+
+          <button class="btn btn-primary" id="openMaps">Otvori rutu u Google Maps</button>
+          <p class="muted tiny">Klik otvara novu karticu s navigacijom.</p>
+        </div>
+
+        <div class="map">
+          <!-- Embed: radi bez API ključa (basic embed) -->
+          <iframe
+            title="Google Maps - BMW Jankomir"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Jankomir%20Zagreb%20industrijska%20zona&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
